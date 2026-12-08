@@ -1,9 +1,8 @@
-<p>piede-pagina works!</p>
-<p>{{luogo}}</p>
-<ul>
+<footer>
+  <div>{{ luogo }}</div>
+  <ul>
     @for (s of sponsor; track s) {
-  <li>
-    {{s}}
-  </li>
-}
-</ul>
+      <li>{{ s }}</li>
+    }
+  </ul>
+</footer>

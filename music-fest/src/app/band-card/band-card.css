@@ -1,0 +1,12 @@
+.card {
+  width: 150px;
+  padding: 12px;
+  border: 2px solid #ff4f8b;
+  border-radius: 10px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.card:hover {
+  background-color: #ffe3ee;
+}
