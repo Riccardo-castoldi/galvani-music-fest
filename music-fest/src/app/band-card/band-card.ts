@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
-
+import { Input } from '@angular/core';
 @Component({
   imports: [],
   selector: 'app-band-card',
   styleUrl: './band-card.css',
   templateUrl: './band-card.html',
 })
-export class BandCard {}
+export class BandCard {
+  @Input() nome=''; 
+}

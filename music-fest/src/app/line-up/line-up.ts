@@ -6,4 +6,9 @@ import { BandCard } from '../band-card/band-card';
   styleUrl: './line-up.css',
   templateUrl: './line-up.html',
 })
-export class LineUp {}
+export class LineUp {
+  band: string[];
+  constructor(){
+    this.band = ['i bulloni', 'lunedi', 'sinapsi', 'ritardo', 'wifi', 'compito']
+  }
+}
