@@ -6,4 +6,11 @@ import { Component } from '@angular/core';
   styleUrl: './intestazione.css',
   templateUrl: './intestazione.html',
 })
-export class Intestazione {}
+export class Intestazione {
+  nomefestival: string;
+  edizione: number;
+  constructor(){
+    this.edizione = 2026;
+    this.nomefestival = 'music fest';
+  }
+}
