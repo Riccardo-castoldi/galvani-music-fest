@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-
+import { Input } from '@angular/core';
 @Component({
   imports: [],
   selector: 'app-piede-pagina',
@@ -7,8 +7,10 @@ import { Component } from '@angular/core';
   templateUrl: './piede-pagina.html',
 })
 export class PiedePagina {
-  luogo: string;
+   luogo: string;
+   sponsor: string[];
   constructor(){
-    this.luogo = 'galvani'
+    this.luogo = 'palco principale';
+    this.sponsor = ['Sponsor 1', 'Sponsor 2', 'Sponsor 3'];
   }
 }
